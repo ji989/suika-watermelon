@@ -6,6 +6,8 @@
 
 https://ji989.github.io/suika-watermelon/
 
+> 国内访问 GitHub Pages 偶尔会慢，打不开时可以换用豆包托管镜像。
+
 ## 玩法
 
 - 按住屏幕左右移动选位置，松手投下水果
