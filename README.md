@@ -24,3 +24,9 @@ https://ji989.github.io/suika-watermelon/
 ## 更新游戏
 
 在 Actions 里手动运行 `Deploy game to GitHub Pages`（workflow_dispatch），或往 `main` 推一次提交，工作流会重新拉取最新构建产物、覆盖 `index.html` 并刷新 Pages。
+
+## 版权与授权
+
+本作品版权归作者所有（© 2026 季治宇 / ji989），**保留所有权利**。仓库对外公开仅为方便在线试玩与静态托管，**不构成对任何使用方式的授权**：不得复制、修改、再分发，不得用于商业用途。完整条款见 [LICENSE](LICENSE)。
+
+本仓库不适用 MIT、Apache-2.0 等任何开源协议；需要商用、二创或移植授权请通过 Issues 联系作者。
